@@ -4,5 +4,13 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        traverse_seen = set(nums)
-        return len(traverse_seen) != len(nums) 
+        """
+        time complexity: o(n)
+        space complexity: O(n) 
+        """
+        traverse = set() 
+        for i in nums:
+            if i in traverse:
+                return True
+            traverse.add(i)
+        return False
