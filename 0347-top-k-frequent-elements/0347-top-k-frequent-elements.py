@@ -5,6 +5,7 @@ class Solution(object):
         :type k: int
         :rtype: List[int]
         """
+        "TC: O(nlogn), sc:O(n)"
         count = {}
 
         for n in nums:
